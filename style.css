@@ -1,0 +1,15 @@
+.main-logo{
+    height: 75px;
+    width: 75px;
+    background-color: aquamarine;
+    border-radius: 50%;
+    background-image: 
+url(https://www.google.com/imgres?q=madrid&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fid%2F5%2F56%2FReal_Madrid_CF.svg&imgrefurl=https%3A%2F%2Fid.wikipedia.org%2Fwiki%2FReal_Madrid_C.F.&docid=3m-4604YFzs-pM&tbnid=0-DJN646zop7ZM&vet=12ahUKEwjMyL6IvLqQAxUO-TgGHafIEuQQM3oECBIQAA..i&w=262&h=352&hcb=2&ved=2ahUKEwjMyL6IvLqQAxUO-TgGHafIEuQQM3oECBIQAA);
+    background-size: cover;
+}
+
+.main-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

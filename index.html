@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">MyPortfolio</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#profile" class="nav-link">Our Profile</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#message" class="nav-link">Message Us</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="container">
+            <div class="welcome-section">
+                <h1>Hi, <span id="userName">Semua</span>!</h1>
+                <p>Welcome to my creative portfolio website</p>
+                <button class="cta-button" onclick="scrollToSection('profile')">Explore More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="section">
+        <div class="container">
+            <!-- Photo Banner -->
+            <div class="banner-section">
+                <div class="banner-image">
+                    <img src="https://via.placeholder.com/1200x400" alt="Company Banner">
+                </div>
+            </div>
+
+            <!-- About Company -->
+            <div class="about-section">
+                <h2>About myself</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hai, saya Sulthon! 👋
+Saya baru mulai belajar web coding. Masih pemula, tapi semangat banget buat bikin website keren suatu hari nanti! 🚀</p>
+                        <p>saya belajar dari web programing profesional supaya bisa membangun web yang inovatif dan menarik, supaya siap menghadapi tantangan terbaru dalam industri teknologi.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                        </div>
+                        <div class="stat-item">
+                        </div>
+                        <div class="stat-item">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision & Mission -->
+            <div class="vision-mission-section">
+                <div class="vm-container">
+                    <div class="vision">
+                        <h2>My Vision</h2>
+                        <p>Menjadi programer terdepan yang memberikan dampak positif bagi masyarakat melalui inovasi dan kreativitas tanpa batas.</p>
+                    </div>
+                    <div class="mission">
+                        <h2>My Mission</h2>
+                        <ul>
+                            <li>Menyediakan solusi digital yang berkualitas tinggi</li>
+                            <li>Selalu berinovasi dalam teknologi terkini</li>
+                            <li>Membangun hubungan jangka panjang dengan klien</li>
+                            <li>Memberikan nilai tambah bagi komunitas</li>
+                            <li>Mengembangkan talenta digital Indonesia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Us Section -->
+    <section id="message" class="section">
+        <div class="container">
+            <h2>Message Us</h2>
+            <form id="messageForm" class="message-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="interest">Interest:</label>
+                    <select id="interest" name="interest" required>
+                        <option value="">Select Interest</option>
+                        <option value="web-design">Web Design</option>
+                        <option value="development">Development</option>
+                        <option value="consultation">Consultation</option>
+                        <option value="collaboration">Collaboration</option>
+                    </select>
+                    <span class="error-message" id="interestError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+            <!-- Form Result Display -->
+            <div id="formResult" class="form-result" style="display: none;">
+                <h3>Form Submission Result</h3>
+                <div class="result-content">
+                    <p><strong>Name:</strong> <span id="resultName"></span></p>
+                    <p><strong>Email:</strong> <span id="resultEmail"></span></p>
+                    <p><strong>Interest:</strong> <span id="resultInterest"></span></p>
+                    <p><strong>Message:</strong> <span id="resultMessage"></span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
